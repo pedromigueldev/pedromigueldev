@@ -1,19 +1,16 @@
-### Hi!, I'm Pedro Miguel :)
-I do mobile, desktop and fullstack web development.
+# Hi! I'm Pedro Miguel 😊
+
+I do mobile, desktop and full-stack web development.
 
 ### Tech I have experience with.
-* React (and Native),
-* Jetpack Compose
-* C, 
-* Vala, 
-* GTK
+* React (and Native)
+* .NET & .NET MAUI
+* Gtk, Vala and C
 * Postgree
 * SQLServer
 * Firebase
 
-Social Networks: [Instagram](https://www.instagram.com/miguel.oshi/), [Linkedin](https://www.linkedin.com/in/pedro-miguel-276525207/).
-
-In the pinned projects, you will see some of the projects that I enjoyed the most or that I am sufficiently satisfied with :D
+Social Networks: [Linkedin](https://www.linkedin.com/in/pedro-miguel-276525207/).
 
 ---
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=pedromigueldev)](https://github.com/anuraghazra/github-readme-stats)
