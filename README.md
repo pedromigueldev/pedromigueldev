@@ -13,4 +13,4 @@ I do mobile, desktop and full-stack web development.
 Social Networks: [Linkedin](https://www.linkedin.com/in/pedro-miguel-276525207/).
 
 ---
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=pedromigueldev)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=pedromigueldev)](https://github.com/anuraghazra/github-readme-stats)
